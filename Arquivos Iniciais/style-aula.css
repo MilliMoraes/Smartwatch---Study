@@ -1,0 +1,16 @@
+* {
+    margin: 0; /* Comando para zerar a margem da página e iniciar o documento zerado */
+} 
+
+img {
+    width: 50px;
+}
+
+div {
+    background-color: #175a2c;
+    width: 150px;
+}
+
+p{
+    color: white;
+}
